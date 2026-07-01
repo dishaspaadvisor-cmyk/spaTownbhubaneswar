@@ -96,11 +96,7 @@ ${form.message}
                     </h3>
 
                     <p className="mt-2 leading-7 text-slate-600">
-                      Spa Town Bhubaneswar
-                      <br />
-                      Premium Wellness & Spa Center
-                      <br />
-                      Bhubaneswar, Maharashtra
+                      Shop No.101, 1st Floor, Krishna Buildmart, Above Kotak Bank, Cuttack Road, Laxmisagar Square, Bhubaneswar - 751006 Odisha
                     </p>
                   </div>
                 </div>

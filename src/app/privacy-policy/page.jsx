@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Privacy Policy - Reva Wellness Spa",
-  description: "Privacy practices and how Reva Wellness Spa handles personal information.",
+  title: "Privacy Policy - Spa town Bhubaneswar",
+  description: "Privacy practices and how Spa town Bhubaneswar handles personal information.",
 };
 
 export default function PrivacyPolicy() {
@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
 
         <section className="mt-8">
           <h2 className="text-2xl font-semibold text-[#3B1300]">1. Introduction</h2>
-          <p className="mt-2 text-gray-700 leading-7">Reva Wellness Spa values your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard information obtained through our website and services.</p>
+          <p className="mt-2 text-gray-700 leading-7">Spa town Bhubaneswar values your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard information obtained through our website and services.</p>
         </section>
 
         <section className="mt-6">

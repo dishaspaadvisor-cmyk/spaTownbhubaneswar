@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Terms & Conditions - Reva Wellness Spa",
-  description: "Terms and conditions for Reva Wellness Spa services and website use.",
+  title: "Terms & Conditions - Spa town Bhubaneswar",
+  description: "Terms and conditions for Spa town Bhubaneswar services and website use.",
 };
 
 export default function TermsPage() {
@@ -18,7 +18,7 @@ export default function TermsPage() {
         <section className="mt-8">
           <h2 className="text-2xl font-semibold text-[#3B1300]">1. Acceptance of Terms</h2>
           <p className="mt-2 text-gray-700 leading-7">
-            By accessing this website or booking services with Reva Wellness Spa, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, please refrain from using our website or services.
+            By accessing this website or booking services with Spa town Bhubaneswar, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, please refrain from using our website or services.
           </p>
         </section>
 
@@ -51,7 +51,7 @@ export default function TermsPage() {
 
         <section className="mt-6">
           <h2 className="text-2xl font-semibold text-[#3B1300]">6. Health & Safety</h2>
-          <p className="mt-2 text-gray-700 leading-7">Clients must disclose any relevant medical conditions, allergies, injuries, or health concerns before receiving spa treatments. Reva Wellness Spa is not responsible for complications resulting from undisclosed health information.</p>
+          <p className="mt-2 text-gray-700 leading-7">Clients must disclose any relevant medical conditions, allergies, injuries, or health concerns before receiving spa treatments. Spa town Bhubaneswar is not responsible for complications resulting from undisclosed health information.</p>
         </section>
 
         <section className="mt-6">
@@ -61,12 +61,12 @@ export default function TermsPage() {
 
         <section className="mt-6">
           <h2 className="text-2xl font-semibold text-[#3B1300]">8. Intellectual Property</h2>
-          <p className="mt-2 text-gray-700 leading-7">All website content, including text, images, logos, graphics, and design elements, is the property of Reva Wellness Spa and may not be copied, reproduced, or distributed without permission.</p>
+          <p className="mt-2 text-gray-700 leading-7">All website content, including text, images, logos, graphics, and design elements, is the property of Spa town Bhubaneswar and may not be copied, reproduced, or distributed without permission.</p>
         </section>
 
         <section className="mt-6">
           <h2 className="text-2xl font-semibold text-[#3B1300]">9. Limitation of Liability</h2>
-          <p className="mt-2 text-gray-700 leading-7">Reva Wellness Spa shall not be liable for any indirect, incidental, or consequential damages arising from the use of our website or spa services.</p>
+          <p className="mt-2 text-gray-700 leading-7">Spa town Bhubaneswar shall not be liable for any indirect, incidental, or consequential damages arising from the use of our website or spa services.</p>
         </section>
 
         <section className="mt-6">
