@@ -37,7 +37,7 @@ export default function RootLayout({ children }) {
           content="LrGNuKxSj2_7Jl6gWSrQ362tS4ZYZU-j0nfPaanKaDk"
         />
 
-        {/* Google Tag (gtag.js) */}
+        {/* Google Tag */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=AW-18310837817"
           strategy="afterInteractive"
@@ -47,9 +47,35 @@ export default function RootLayout({ children }) {
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
+            window.gtag = gtag;
 
+            gtag('js', new Date());
             gtag('config', 'AW-18310837817');
+          `}
+        </Script>
+
+        {/* Conversion Function */}
+        <Script id="google-conversion" strategy="afterInteractive">
+          {`
+            function gtag_report_conversion(url) {
+              var callback = function () {
+                if (typeof(url) != 'undefined') {
+                  window.location = url;
+                }
+              };
+
+              gtag('event', 'conversion', {
+                'send_to': 'AW-18310837817/0wTACPqSq80cELnspJtE',
+                'value': 1.0,
+                'currency': 'INR',
+                'transaction_id': '',
+                'event_callback': callback
+              });
+
+              return false;
+            }
+
+            window.gtag_report_conversion = gtag_report_conversion;
           `}
         </Script>
       </head>
