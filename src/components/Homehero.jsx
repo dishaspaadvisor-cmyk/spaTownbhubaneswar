@@ -11,14 +11,14 @@ import "swiper/css/pagination";
 
 const slides = [
   {
-    image: "/hero/hero1.png",
-    title: "Best Spa Available in Bhubaneswar",
+    image: "/hero/11.png",
+    title: "Best Spa in Bhubaneswar",
     description:
       "Experience luxury wellness therapies, professional massage services, and complete relaxation at Spa Town Bhubaneswar.",
   },
   {
-    image: "/hero/hero2.png",
-    title: "Expert Staff Available ",
+    image: "/hero/22.png",
+    title: "Expert Staff Available",
     description:
       "Refresh your body, calm your mind, and restore your energy with our premium spa treatments and expert therapists.",
   },
@@ -26,7 +26,7 @@ const slides = [
 
 export default function HeroSection() {
   return (
-    <section className="relative h-[450px] overflow-hidden sm:h-[500px] md:h-[600px]">
+    <section className="relative h-[450px] overflow-hidden sm:h-[520px] md:h-[650px]">
       <Swiper
         modules={[Autoplay, EffectFade, Pagination]}
         effect="fade"
@@ -40,48 +40,40 @@ export default function HeroSection() {
       >
         {slides.map((slide, index) => (
           <SwiperSlide key={index}>
-            <div className="relative h-[450px] overflow-hidden sm:h-[500px] md:h-[600px]">
-              {/* Background */}
+            <div className="relative h-[450px] sm:h-[520px] md:h-[650px]">
+              {/* Background Image */}
               <Image
                 src={slide.image}
                 alt={slide.title}
                 fill
                 priority
-                className="object-cover"
+                className="object-cover object-top"
               />
 
+              {/* Overlay */}
+              <div className="absolute inset-0 bg-black/35" />
 
               {/* Content */}
-              <div className="absolute inset-0 flex items-center justify-center px-6 -mt-20 md:-mt-24">
-                <div className="max-w-4xl text-center text-white">
-                  {/* Badge */}
-                  <span
-                    className="inline-flex rounded-full border px-5 py-2 text-sm font-medium uppercase tracking-[0.25em] backdrop-blur-md"
-                    style={{
-                      borderColor: SITE.brand,
-                      color: SITE.brand,
-                      backgroundColor: "rgba(0,0,0,0.25)",
-                    }}
-                  >
-                    Spa Town Bhubaneswar
-                  </span>
-
+              <div className="absolute inset-0 flex items-center justify-center px-5">
+                <div className="mx-auto max-w-4xl text-center text-white">
                   {/* Heading */}
-                  <h1 className="mt-4 text-4xl font-bold leading-tight md:text-6xl lg:text-7xl">
+                  <h1 className="text-3xl font-bold leading-tight sm:text-5xl md:text-6xl lg:text-7xl">
                     {slide.title}
                   </h1>
 
-                  {/* Orange Line */}
+                  
+
+                  {/* Brand Line */}
                   <div
-                    className="mx-auto mt-8 h-1 w-24 rounded-full"
+                    className="mx-auto mt-6 h-1 w-24 rounded-full"
                     style={{ backgroundColor: SITE.brand }}
                   />
 
                   {/* Buttons */}
-                  <div className="mt-10 flex flex-wrap justify-center gap-4">
+                  <div className="mt-8 flex flex-row justify-center gap-3 sm:gap-5">
                     <a
                       href={`tel:${SITE.phoneCall}`}
-                      className="rounded-full px-8 py-4 font-semibold text-white transition duration-300 hover:scale-105"
+                      className="flex h-12 flex-1 items-center justify-center rounded-full px-4 text-sm font-semibold text-white transition duration-300 hover:scale-105 sm:h-14 sm:flex-none sm:min-w-[180px] sm:px-8 sm:text-base"
                       style={{
                         backgroundColor: SITE.brand,
                       }}
@@ -96,7 +88,7 @@ export default function HeroSection() {
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="rounded-full bg-[#25D366] px-8 py-4 font-semibold text-white transition duration-300 hover:scale-105"
+                      className="flex h-12 flex-1 items-center justify-center rounded-full bg-[#25D366] px-4 text-sm font-semibold text-white transition duration-300 hover:scale-105 sm:h-14 sm:flex-none sm:min-w-[180px] sm:px-8 sm:text-base"
                     >
                       WhatsApp
                     </a>

@@ -82,11 +82,13 @@ export default function AboutSection() {
 
             <div className="relative overflow-hidden rounded-[32px] bg-white ">
               <div className="relative h-[420px] md:h-[520px]">
-                <Image
-                  src="/services/6.jpg"
-                  alt="Spa Town Bhubaneswar"
+                      <Image
+                  src="/services/55.webp"
+                  alt="About Spa Town Bhubaneswar"
                   fill
-                  className="object-cover transition duration-700 hover:scale-105"
+                  priority
+                  sizes="100vw"
+                  className="object-cover object-top"
                 />
               </div>
             </div>

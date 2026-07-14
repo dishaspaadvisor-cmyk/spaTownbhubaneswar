@@ -12,37 +12,37 @@ export const metadata = {
 const services = [
   {
     title: "Jacuzzi Massage",
-    image: "/services/1.jpg",
+    image: "/services/11.webp",
     description:
       "Complete body relaxation therapy designed to reduce stress and improve circulation.",
   },
   {
     title: "Thai Massage",
-    image: "/services/2.jpg",
+    image: "/services/22.webp",
     description:
       "Traditional Thai techniques to improve flexibility and restore body balance.",
   },
   {
     title: "Deep Tissue Massage",
-    image: "/services/3.jpg",
+    image: "/services/33.webp",
     description:
       "Focused pressure therapy that targets deep muscle tension and soreness.",
   },
   {
     title: "Hot Oil Massage",
-    image: "/services/4.jpg",
+    image: "/services/44.webp",
     description:
       "Warm aromatic oils nourish the skin while providing complete relaxation.",
   },
   {
     title: "Swedish Massage",
-    image: "/services/5.jpg",
+    image: "/services/55.webp",
     description:
       "Gentle and soothing massage that improves circulation and wellness.",
   },
   {
     title: "Couple Massage",
-    image: "/services/6.jpg",
+    image: "/services/66.webp",
     description:
       "Luxury spa experience designed for couples seeking relaxation together.",
   },
@@ -90,13 +90,14 @@ export default function ServicesSection() {
             >
               {/* Image */}
               <div className="relative h-[280px] overflow-hidden">
-                <Image
-                  src={service.image}
-                  alt={service.title}
-                  fill
-                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-cover transition duration-700 group-hover:scale-110"
-                />
+               <Image
+                 src={service.image}
+                 alt={service.title}
+                 fill
+                 priority
+                 sizes="100vw"
+                 className="object-cover object-top"
+               />
 
                 <div
                   className="absolute inset-0 opacity-0 transition duration-500 group-hover:opacity-100"

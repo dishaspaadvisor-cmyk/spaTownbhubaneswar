@@ -9,6 +9,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { SITE } from "@/lib/siteConfig";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function ContactSection() {
   const [form, setForm] = useState({
@@ -207,7 +208,7 @@ ${form.message}
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 rounded-full border border-[#25D366] px-8 py-4 font-semibold text-[#25D366] transition hover:bg-[#25D366] hover:text-white"
               >
-                <MessageCircle size={20} />
+                <FaWhatsapp size={20} />
                 WhatsApp
               </a>
             </div>

@@ -11,27 +11,19 @@ export default function ContactHeroSection() {
   return (
     <section className="relative h-[500px] overflow-hidden md:h-[600px]">
       <Image
-        src="/hero/hero1.png"
-        alt="Contact Spa Town"
-        fill
-        priority
-        className="object-cover"
-      />
+  src="/hero/11.png"
+  alt="About Spa Town Bhubaneswar"
+  fill
+  priority
+  sizes="100vw"
+  className="object-cover object-top"
+/>
 
 
 
       <div className="absolute inset-0 flex items-center justify-center px-6">
         <div className="max-w-4xl text-center text-white">
-          <span
-            className="inline-flex rounded-full border px-5 py-2 text-sm font-medium uppercase tracking-[0.25em] backdrop-blur-md"
-            style={{
-              borderColor: SITE.brand,
-              color: SITE.brand,
-              backgroundColor: "rgba(0,0,0,0.25)",
-            }}
-          >
-            {metadata.title}
-          </span>
+          
 
           <h1 className="mt-8 text-4xl font-bold leading-tight md:text-6xl">
             {metadata.description}
@@ -43,24 +35,29 @@ export default function ContactHeroSection() {
           />
 
 
-          <div className="mt-10 flex flex-wrap justify-center gap-4">
-            <a
-              href={`tel:${SITE.phoneCall}`}
-              className="rounded-full px-8 py-4 font-semibold text-white"
-              style={{ backgroundColor: SITE.brand }}
-            >
-              📞 Call Now
-            </a>
+          <div className="mt-8 flex flex-row justify-center gap-3 sm:gap-5">
+                    <a
+                      href={`tel:${SITE.phoneCall}`}
+                      className="flex h-12 flex-1 items-center justify-center rounded-full px-4 text-sm font-semibold text-white transition duration-300 hover:scale-105 sm:h-14 sm:flex-none sm:min-w-[180px] sm:px-8 sm:text-base"
+                      style={{
+                        backgroundColor: SITE.brand,
+                      }}
+                    >
+                      📞 Call Now
+                    </a>
 
-            <a
-              href={`https://wa.me/${SITE.phoneWhatsApp.replace("+", "")}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full bg-[#25D366] px-8 py-4 font-semibold text-white"
-            >
-              WhatsApp
-            </a>
-          </div>
+                    <a
+                      href={`https://wa.me/${SITE.phoneWhatsApp.replace(
+                        "+",
+                        ""
+                      )}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex h-12 flex-1 items-center justify-center rounded-full bg-[#25D366] px-4 text-sm font-semibold text-white transition duration-300 hover:scale-105 sm:h-14 sm:flex-none sm:min-w-[180px] sm:px-8 sm:text-base"
+                    >
+                      WhatsApp
+                    </a>
+                  </div>
 
         </div>
       </div>
