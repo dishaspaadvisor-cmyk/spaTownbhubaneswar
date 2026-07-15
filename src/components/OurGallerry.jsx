@@ -11,15 +11,15 @@ export const metadata = {
 
 
 const galleryImages = [
-  "/gallary/1.png",
-  "/gallary/2.png",
-  "/gallary/3.png",
-  "/gallary/4.png",
-  "/gallary/5.png",
-  "/gallary/6.png",
-  "/gallary/7.png",
-  "/gallary/8.png",
-  "/gallary/1.png"
+  "/gallary/1.jpeg",
+  "/gallary/2.jpeg",
+  "/gallary/3.jpeg",
+  "/gallary/4.jpeg",
+  "/gallary/5.jpeg",
+  "/gallary/6.jpeg",
+  "/gallary/7.jpeg",
+  "/gallary/8.jpeg",
+  "/gallary/1.jpeg"
 ];
 
 export default function GallerySection() {
@@ -70,15 +70,7 @@ export default function GallerySection() {
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   className="object-cover transition duration-700 group-hover:scale-110"
                 />
-
-                {/* Overlay */}
-                <div
-                  className="absolute inset-0 opacity-0 transition duration-500 group-hover:opacity-100"
-                  style={{
-                    background:
-                      "linear-gradient(to top, rgba(0,0,0,.6), transparent)",
-                  }}
-                />
+                
               </div>
             </div>
           ))}
